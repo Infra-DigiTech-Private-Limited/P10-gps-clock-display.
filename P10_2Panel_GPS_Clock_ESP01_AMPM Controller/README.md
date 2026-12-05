@@ -34,7 +34,7 @@
 ## Repository layout
 
 ```
-P10-2panel gps clock/
+P10_2Panel_GPS_Clock_ESP01_AMPM Controller/
 ├── ATmega328P_Clock/
 │   └── ATmega328P_Clock.ino          ← main clock (GPS + RTC + P10 display)
 ├── ESP01_Format_Controller/
