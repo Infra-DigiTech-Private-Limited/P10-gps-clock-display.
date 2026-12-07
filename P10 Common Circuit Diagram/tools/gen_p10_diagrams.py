@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Draw the P10 repo wiring diagrams as SVG.
 
-Usage:  python3 gen_p10_diagrams.py <common_out.svg> <clock6_ampm_out.svg>
+Usage:  python3 gen_p10_diagrams.py <p10_common_out.svg> <clock6_ampm_out.svg>
 
-1. Common P10 connection: ATmega328P (DMD2 SPIDMD default pins) -> P10 HUB12
-   input connector, and the panel chain order for 3x1 and 3x2 layouts.
+1. P10 common circuit: ATmega328P (DMD2 SPIDMD default pins) -> P10 HUB12
+   input connector, RTC, GPS, ESP-01 link, and the 3x1 / 3x2 panel chain order.
 2. 6-panel GPS clock with AM/PM (GPS_P10_CLOCK_12H_AMPM_24H).
 """
 import sys
@@ -198,9 +198,9 @@ def chain(s, x, y, wide, high, title, pw=110, ph=58, gx=24, gy=34):
 # 1. COMMON P10 CONNECTION
 # --------------------------------------------------------------------------
 def common_diagram():
-    s = Svg(1460, 1230)
-    s.text(730, 40, "P10 panel connection — common to all Infra DigiTech P10 projects (DMD2 SPIDMD)", 22, "middle", "bold")
-    s.text(730, 64, "ATmega328P / Arduino Uno → HUB12 input of the first panel · RTC and GPS connection · panel chain order", 13, "middle", c=C_DIM)
+    s = Svg(1460, 1470)
+    s.text(730, 40, "P10 Common Circuit Diagram — all Infra DigiTech P10 projects (DMD2 SPIDMD)", 22, "middle", "bold")
+    s.text(730, 64, "ATmega328P / Arduino Uno → HUB12 input of the first panel · RTC · GPS · ESP-01 · panel chain order", 13, "middle", c=C_DIM)
 
     # MCU (only the pins that matter here)
     x1, x2, top = 110, 370, 120
@@ -264,20 +264,41 @@ def common_diagram():
     s.line(1050, 756, 1090, 756, C_GND); s.gnd(1050, 756)
     s.text(960, 677, "module has 4.7k pull-ups", 11, "middle", c=C_DIM, italic=True)
 
+    # ---- ESP-01 section
+    s.text(110, 822, "ESP-01 Wi-Fi link — P10 projects with ESP (3-Panel, 2-Panel ESP01)", 16, "start", "bold")
+    s.line(110, 832, 1350, 832, "#cfd8dc", 1.5)
+    ex1, ex2 = 560, 820
+    s.box(ex1, 865, ex2, 975, "ATmega328P / Uno", "#e3f2fd", "SoftwareSerial RX, 1200 baud")
+    s.text(ex1+14, 895, "pin 6 · D4  (ESP RX)", 13, "start", "bold"); s.line(ex1-30, 890, ex1, 890, C_SIG)
+    s.text(ex1+14, 925, "pin 11 · D5  (n.c., unused TX)", 12, c="#90a4ae")
+    s.text(ex1+14, 958, "GND pin 8 / 22", 12, c=C_DIM)
+    s.box(110, 865, 330, 1000, "ESP-01 (ESP8266)", "#f3e5f5", "TX, RX, GPIO0, RST: not connected")
+    for lbl, y in (("GPIO2", 890), ("VCC", 918), ("CH_PD / EN", 946), ("GND", 974)):
+        s.text(120, y+5, lbl, 13, "start", "bold")
+    s.line(330, 890, ex1-30, 890, C_SIG)
+    s.text(445, 882, "FMT,12 / FMT,24  →", 11, "middle", c=C_SIG)
+    s.line(330, 918, 370, 918, C_PWR); s.line(330, 946, 370, 946, C_PWR); s.line(370, 918, 370, 946, C_PWR)
+    s.dot(370, 932, C_PWR); s.line(370, 932, 390, 932, C_PWR); s.tag(390, 932, "+3.3V only", C_PWR, "start")
+    s.line(330, 974, 380, 974, C_GND); s.gnd(380, 974)
+    s.box(1090, 865, 1350, 1000, "ESP link rules", "#fafafa")
+    rules = ["One wire, ESP → ATmega only.", "GPIO2 is used, not TX: the ESP prints", "boot messages on TX at power-up.",
+             "No pull-down on the GPIO2 wire", "(GPIO2 must be HIGH at boot).", "ESP_BAUD 1200 in both sketches."]
+    for k, t in enumerate(rules): s.text(1104, 888 + k*19, t, 12)
+
     # chains
-    chain(s, 110, 860, 3, 1, "3 × 1 chain (96 × 16) — viewed from the BACK")
-    chain(s, 760, 860, 3, 2, "3 × 2 chain (96 × 32) — viewed from the BACK")
+    chain(s, 110, 1100, 3, 1, "3 × 1 chain (96 × 16) — viewed from the BACK")
+    chain(s, 760, 1100, 3, 2, "3 × 2 chain (96 × 32) — viewed from the BACK")
 
     # notes
-    s.box(110, 1070, 1350, 1200, "Notes", "#fafafa")
+    s.box(110, 1310, 1350, 1440, "Notes", "#fafafa")
     notes = [
         "Pins come from DMD2's SPIDMD defaults (nOE = D9, A = D6, B = D7, LAT = D8) plus hardware SPI (D11 data, D13 clock). Same in every P10 sketch in this repo.",
         "Chain order follows how DMD2 shifts the data: the controller cable goes into the BOTTOM row, then the bottom row's last OUT goes up to the top row's first IN.",
         "Use short, good-quality ribbon cables. If the top and bottom halves look swapped, swap the cable between the rows (P3 OUT → P4 IN).",
         "GPS TX → D0 through J2 (remove J2 while uploading). RTC on A4/A5. Panel power is not shown. Join all GND together.",
     ]
-    for k, t in enumerate(notes): s.text(130, 1100 + k*22, t, 12)
-    s.legend(130, 1188, [("P10 signals", C_SPI), ("GND", C_GND), ("Power", C_PWR), ("I²C (RTC)", C_I2C), ("GPS", C_GPS)])
+    for k, t in enumerate(notes): s.text(130, 1340 + k*22, t, 12)
+    s.legend(130, 1428, [("P10 signals", C_SPI), ("GND", C_GND), ("Power", C_PWR), ("I²C (RTC)", C_I2C), ("GPS", C_GPS), ("ESP link", C_SIG)])
     return s.done()
 
 
@@ -363,7 +384,7 @@ def clock6_ampm_diagram():
 
     # ---- P10 connector (net-labelled)
     cx, cy = 1150, 560
-    s.box(cx, cy, cx+180, cy+340, "P10 HUB12 IN (panel P1)", "#fff8e1", "see common/ for pinout & chain")
+    s.box(cx, cy, cx+180, cy+340, "P10 HUB12 IN (panel P1)", "#fff8e1", "see P10 Common Circuit Diagram")
     rows = [("1  OE", "P10 OE"), ("3  A", "P10 A"), ("5  B", "P10 B"), ("9  CLK", "P10 CLK"),
             ("11 LAT", "P10 LAT"), ("13 R", "P10 R")]
     for k, (pin, net) in enumerate(rows):

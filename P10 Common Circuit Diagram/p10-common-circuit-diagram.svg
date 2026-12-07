@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1230" viewBox="0 0 1460 1230" font-family="Arial, Helvetica, sans-serif">
-<rect width="1460" height="1230" fill="#ffffff"/>
-<text x="730" y="40" font-size="22" text-anchor="middle" font-weight="bold" fill="#212121">P10 panel connection — common to all Infra DigiTech P10 projects (DMD2 SPIDMD)</text>
-<text x="730" y="64" font-size="13" text-anchor="middle" font-weight="normal" fill="#546e7a">ATmega328P / Arduino Uno → HUB12 input of the first panel · RTC and GPS connection · panel chain order</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1470" viewBox="0 0 1460 1470" font-family="Arial, Helvetica, sans-serif">
+<rect width="1460" height="1470" fill="#ffffff"/>
+<text x="730" y="40" font-size="22" text-anchor="middle" font-weight="bold" fill="#212121">P10 Common Circuit Diagram — all Infra DigiTech P10 projects (DMD2 SPIDMD)</text>
+<text x="730" y="64" font-size="13" text-anchor="middle" font-weight="normal" fill="#546e7a">ATmega328P / Arduino Uno → HUB12 input of the first panel · RTC · GPS · ESP-01 · panel chain order</text>
 <rect x="110" y="120" width="260" height="380" rx="8" fill="#e3f2fd" stroke="#37474f" stroke-width="2"/>
 <text x="240.0" y="110" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">ATmega328P / Uno</text>
 <text x="240.0" y="518" font-size="12" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">pins used by DMD2 SPIDMD</text>
@@ -183,89 +183,129 @@
 <line x1="1044" y1="771" x2="1056" y2="771" stroke="#212121" stroke-width="2.2"/>
 <line x1="1048" y1="776" x2="1052" y2="776" stroke="#212121" stroke-width="2.2"/>
 <text x="960" y="677" font-size="11" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">module has 4.7k pull-ups</text>
-<text x="110" y="846" font-size="14" text-anchor="start" font-weight="bold" fill="#212121">3 × 1 chain (96 × 16) — viewed from the BACK</text>
-<rect x="180" y="860" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="235.0" y="891.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P1</text>
-<text x="235.0" y="907.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="186" y="874" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="284" y="874" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="314" y="860" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="369.0" y="891.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P2</text>
-<text x="369.0" y="907.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="320" y="874" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="418" y="874" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="448" y="860" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="503.0" y="891.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P3</text>
-<text x="503.0" y="907.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="454" y="874" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="552" y="874" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="110" y="875.0" width="52" height="28" rx="4" fill="#e3f2fd" stroke="#37474f" stroke-width="1.6"/>
-<text x="136" y="894.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#212121">MCU</text>
-<polyline points="162,889.0 180,889.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="180,889.0 171,884.0 171,894.0" fill="#1565c0"/>
-<polyline points="290,889.0 314,889.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="314,889.0 305,884.0 305,894.0" fill="#1565c0"/>
-<polyline points="424,889.0 448,889.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="448,889.0 439,884.0 439,894.0" fill="#1565c0"/>
-<text x="760" y="846" font-size="14" text-anchor="start" font-weight="bold" fill="#212121">3 × 2 chain (96 × 32) — viewed from the BACK</text>
-<rect x="830" y="952" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="885.0" y="983.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P1</text>
-<text x="885.0" y="999.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="836" y="966" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="934" y="966" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="964" y="952" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="1019.0" y="983.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P2</text>
-<text x="1019.0" y="999.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="970" y="966" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="1068" y="966" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="1098" y="952" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="1153.0" y="983.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P3</text>
-<text x="1153.0" y="999.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="1104" y="966" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="1202" y="966" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="830" y="860" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="885.0" y="891.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P4</text>
-<text x="885.0" y="907.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="836" y="874" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="934" y="874" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="964" y="860" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="1019.0" y="891.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P5</text>
-<text x="1019.0" y="907.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="970" y="874" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="1068" y="874" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="1098" y="860" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
-<text x="1153.0" y="891.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P6</text>
-<text x="1153.0" y="907.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
-<text x="1104" y="874" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
-<text x="1202" y="874" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
-<rect x="760" y="967.0" width="52" height="28" rx="4" fill="#e3f2fd" stroke="#37474f" stroke-width="1.6"/>
-<text x="786" y="986.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#212121">MCU</text>
-<polyline points="812,981.0 830,981.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="830,981.0 821,976.0 821,986.0" fill="#1565c0"/>
-<polyline points="940,981.0 964,981.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="964,981.0 955,976.0 955,986.0" fill="#1565c0"/>
-<polyline points="1074,981.0 1098,981.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="1098,981.0 1089,976.0 1089,986.0" fill="#1565c0"/>
-<polyline points="1208,981.0 1222,981.0 1222,935.0 816,935.0 816,889.0 830,889.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="830,889.0 821,884.0 821,894.0" fill="#1565c0"/>
-<polyline points="940,889.0 964,889.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="964,889.0 955,884.0 955,894.0" fill="#1565c0"/>
-<polyline points="1074,889.0 1098,889.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
-<polygon points="1098,889.0 1089,884.0 1089,894.0" fill="#1565c0"/>
-<rect x="110" y="1070" width="1240" height="130" rx="8" fill="#fafafa" stroke="#37474f" stroke-width="2"/>
-<text x="730.0" y="1060" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">Notes</text>
-<text x="130" y="1100" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Pins come from DMD2's SPIDMD defaults (nOE = D9, A = D6, B = D7, LAT = D8) plus hardware SPI (D11 data, D13 clock). Same in every P10 sketch in this repo.</text>
-<text x="130" y="1122" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Chain order follows how DMD2 shifts the data: the controller cable goes into the BOTTOM row, then the bottom row's last OUT goes up to the top row's first IN.</text>
-<text x="130" y="1144" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Use short, good-quality ribbon cables. If the top and bottom halves look swapped, swap the cable between the rows (P3 OUT → P4 IN).</text>
-<text x="130" y="1166" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">GPS TX → D0 through J2 (remove J2 while uploading). RTC on A4/A5. Panel power is not shown. Join all GND together.</text>
-<line x1="130" y1="1188" x2="152" y2="1188" stroke="#1565c0" stroke-width="3"/>
-<text x="157" y="1192" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">P10 signals</text>
-<line x1="251.6" y1="1188" x2="273.6" y2="1188" stroke="#212121" stroke-width="3"/>
-<text x="278.6" y="1192" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">GND</text>
-<line x1="320.4" y1="1188" x2="342.4" y2="1188" stroke="#c62828" stroke-width="3"/>
-<text x="347.4" y="1192" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">Power</text>
-<line x1="402.4" y1="1188" x2="424.4" y2="1188" stroke="#2e7d32" stroke-width="3"/>
-<text x="429.4" y="1192" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">I²C (RTC)</text>
-<line x1="510.79999999999995" y1="1188" x2="532.8" y2="1188" stroke="#6a1b9a" stroke-width="3"/>
-<text x="537.8" y="1192" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">GPS</text>
+<text x="110" y="822" font-size="16" text-anchor="start" font-weight="bold" fill="#212121">ESP-01 Wi-Fi link — P10 projects with ESP (3-Panel, 2-Panel ESP01)</text>
+<line x1="110" y1="832" x2="1350" y2="832" stroke="#cfd8dc" stroke-width="1.5"/>
+<rect x="560" y="865" width="260" height="110" rx="8" fill="#e3f2fd" stroke="#37474f" stroke-width="2"/>
+<text x="690.0" y="855" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">ATmega328P / Uno</text>
+<text x="690.0" y="993" font-size="12" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">SoftwareSerial RX, 1200 baud</text>
+<text x="574" y="895" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">pin 6 · D4  (ESP RX)</text>
+<line x1="530" y1="890" x2="560" y2="890" stroke="#ef6c00" stroke-width="2.2"/>
+<text x="574" y="925" font-size="12" text-anchor="start" font-weight="normal" fill="#90a4ae">pin 11 · D5  (n.c., unused TX)</text>
+<text x="574" y="958" font-size="12" text-anchor="start" font-weight="normal" fill="#546e7a">GND pin 8 / 22</text>
+<rect x="110" y="865" width="220" height="135" rx="8" fill="#f3e5f5" stroke="#37474f" stroke-width="2"/>
+<text x="220.0" y="855" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">ESP-01 (ESP8266)</text>
+<text x="220.0" y="1018" font-size="12" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">TX, RX, GPIO0, RST: not connected</text>
+<text x="120" y="895" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">GPIO2</text>
+<text x="120" y="923" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">VCC</text>
+<text x="120" y="951" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">CH_PD / EN</text>
+<text x="120" y="979" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">GND</text>
+<line x1="330" y1="890" x2="530" y2="890" stroke="#ef6c00" stroke-width="2.2"/>
+<text x="445" y="882" font-size="11" text-anchor="middle" font-weight="normal" fill="#ef6c00">FMT,12 / FMT,24  →</text>
+<line x1="330" y1="918" x2="370" y2="918" stroke="#c62828" stroke-width="2.2"/>
+<line x1="330" y1="946" x2="370" y2="946" stroke="#c62828" stroke-width="2.2"/>
+<line x1="370" y1="918" x2="370" y2="946" stroke="#c62828" stroke-width="2.2"/>
+<circle cx="370" cy="932" r="4" fill="#c62828"/>
+<line x1="370" y1="932" x2="390" y2="932" stroke="#c62828" stroke-width="2.2"/>
+<polygon points="390,932 398,921 476.0,921 476.0,943 398,943" fill="#fff" stroke="#c62828" stroke-width="1.6"/>
+<text x="400" y="937" font-size="12" text-anchor="start" font-weight="bold" fill="#c62828">+3.3V only</text>
+<line x1="330" y1="974" x2="380" y2="974" stroke="#212121" stroke-width="2.2"/>
+<line x1="380" y1="974" x2="380" y2="984" stroke="#212121" stroke-width="2.2"/>
+<line x1="370" y1="984" x2="390" y2="984" stroke="#212121" stroke-width="2.2"/>
+<line x1="374" y1="989" x2="386" y2="989" stroke="#212121" stroke-width="2.2"/>
+<line x1="378" y1="994" x2="382" y2="994" stroke="#212121" stroke-width="2.2"/>
+<rect x="1090" y="865" width="260" height="135" rx="8" fill="#fafafa" stroke="#37474f" stroke-width="2"/>
+<text x="1220.0" y="855" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">ESP link rules</text>
+<text x="1104" y="888" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">One wire, ESP → ATmega only.</text>
+<text x="1104" y="907" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">GPIO2 is used, not TX: the ESP prints</text>
+<text x="1104" y="926" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">boot messages on TX at power-up.</text>
+<text x="1104" y="945" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">No pull-down on the GPIO2 wire</text>
+<text x="1104" y="964" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">(GPIO2 must be HIGH at boot).</text>
+<text x="1104" y="983" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">ESP_BAUD 1200 in both sketches.</text>
+<text x="110" y="1086" font-size="14" text-anchor="start" font-weight="bold" fill="#212121">3 × 1 chain (96 × 16) — viewed from the BACK</text>
+<rect x="180" y="1100" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="235.0" y="1131.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P1</text>
+<text x="235.0" y="1147.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="186" y="1114" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="284" y="1114" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="314" y="1100" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="369.0" y="1131.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P2</text>
+<text x="369.0" y="1147.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="320" y="1114" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="418" y="1114" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="448" y="1100" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="503.0" y="1131.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P3</text>
+<text x="503.0" y="1147.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="454" y="1114" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="552" y="1114" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="110" y="1115.0" width="52" height="28" rx="4" fill="#e3f2fd" stroke="#37474f" stroke-width="1.6"/>
+<text x="136" y="1134.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#212121">MCU</text>
+<polyline points="162,1129.0 180,1129.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="180,1129.0 171,1124.0 171,1134.0" fill="#1565c0"/>
+<polyline points="290,1129.0 314,1129.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="314,1129.0 305,1124.0 305,1134.0" fill="#1565c0"/>
+<polyline points="424,1129.0 448,1129.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="448,1129.0 439,1124.0 439,1134.0" fill="#1565c0"/>
+<text x="760" y="1086" font-size="14" text-anchor="start" font-weight="bold" fill="#212121">3 × 2 chain (96 × 32) — viewed from the BACK</text>
+<rect x="830" y="1192" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="885.0" y="1223.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P1</text>
+<text x="885.0" y="1239.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="836" y="1206" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="934" y="1206" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="964" y="1192" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="1019.0" y="1223.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P2</text>
+<text x="1019.0" y="1239.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="970" y="1206" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="1068" y="1206" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="1098" y="1192" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="1153.0" y="1223.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P3</text>
+<text x="1153.0" y="1239.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="1104" y="1206" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="1202" y="1206" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="830" y="1100" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="885.0" y="1131.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P4</text>
+<text x="885.0" y="1147.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="836" y="1114" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="934" y="1114" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="964" y="1100" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="1019.0" y="1131.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P5</text>
+<text x="1019.0" y="1147.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="970" y="1114" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="1068" y="1114" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="1098" y="1100" width="110" height="58" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="1153.0" y="1131.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P6</text>
+<text x="1153.0" y="1147.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="1104" y="1114" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="1202" y="1114" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="760" y="1207.0" width="52" height="28" rx="4" fill="#e3f2fd" stroke="#37474f" stroke-width="1.6"/>
+<text x="786" y="1226.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#212121">MCU</text>
+<polyline points="812,1221.0 830,1221.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="830,1221.0 821,1216.0 821,1226.0" fill="#1565c0"/>
+<polyline points="940,1221.0 964,1221.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="964,1221.0 955,1216.0 955,1226.0" fill="#1565c0"/>
+<polyline points="1074,1221.0 1098,1221.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="1098,1221.0 1089,1216.0 1089,1226.0" fill="#1565c0"/>
+<polyline points="1208,1221.0 1222,1221.0 1222,1175.0 816,1175.0 816,1129.0 830,1129.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="830,1129.0 821,1124.0 821,1134.0" fill="#1565c0"/>
+<polyline points="940,1129.0 964,1129.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="964,1129.0 955,1124.0 955,1134.0" fill="#1565c0"/>
+<polyline points="1074,1129.0 1098,1129.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="1098,1129.0 1089,1124.0 1089,1134.0" fill="#1565c0"/>
+<rect x="110" y="1310" width="1240" height="130" rx="8" fill="#fafafa" stroke="#37474f" stroke-width="2"/>
+<text x="730.0" y="1300" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">Notes</text>
+<text x="130" y="1340" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Pins come from DMD2's SPIDMD defaults (nOE = D9, A = D6, B = D7, LAT = D8) plus hardware SPI (D11 data, D13 clock). Same in every P10 sketch in this repo.</text>
+<text x="130" y="1362" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Chain order follows how DMD2 shifts the data: the controller cable goes into the BOTTOM row, then the bottom row's last OUT goes up to the top row's first IN.</text>
+<text x="130" y="1384" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Use short, good-quality ribbon cables. If the top and bottom halves look swapped, swap the cable between the rows (P3 OUT → P4 IN).</text>
+<text x="130" y="1406" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">GPS TX → D0 through J2 (remove J2 while uploading). RTC on A4/A5. Panel power is not shown. Join all GND together.</text>
+<line x1="130" y1="1428" x2="152" y2="1428" stroke="#1565c0" stroke-width="3"/>
+<text x="157" y="1432" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">P10 signals</text>
+<line x1="251.6" y1="1428" x2="273.6" y2="1428" stroke="#212121" stroke-width="3"/>
+<text x="278.6" y="1432" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">GND</text>
+<line x1="320.4" y1="1428" x2="342.4" y2="1428" stroke="#c62828" stroke-width="3"/>
+<text x="347.4" y="1432" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">Power</text>
+<line x1="402.4" y1="1428" x2="424.4" y2="1428" stroke="#2e7d32" stroke-width="3"/>
+<text x="429.4" y="1432" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">I²C (RTC)</text>
+<line x1="510.79999999999995" y1="1428" x2="532.8" y2="1428" stroke="#6a1b9a" stroke-width="3"/>
+<text x="537.8" y="1432" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">GPS</text>
+<line x1="579.5999999999999" y1="1428" x2="601.5999999999999" y2="1428" stroke="#ef6c00" stroke-width="3"/>
+<text x="606.5999999999999" y="1432" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">ESP link</text>
 </svg>

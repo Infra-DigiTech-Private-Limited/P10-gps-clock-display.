@@ -69,7 +69,7 @@ This is a single ATmega328P sketch. It has no ESP-01 or Wi-Fi.
 
 ![Connection diagram](circuit/connection-diagram.svg)
 
-P10 connector pinout and panel chain order are shared by all P10 projects: see [`common/`](../common/).
+P10 connector pinout and panel chain order are shared by all P10 projects: see [P10 Common Circuit Diagram](../P10%20Common%20Circuit%20Diagram/).
 
 | ATmega pin | Arduino pin | Connects to |
 |---|---|---|
@@ -78,7 +78,7 @@ P10 connector pinout and panel chain order are shared by all P10 projects: see [
 | Pin 5 (PD3) | D3 | 12/24-hour switch or jumper → GND |
 | Pin 27 (PC4) | A4 / SDA | DS3231 SDA |
 | Pin 28 (PC5) | A5 / SCL | DS3231 SCL |
-| Pins 12, 13, 14, 15, 17, 19 | D6, D7, D8, D9, D11, D13 | P10 HUB12 IN: A, B, LAT, OE, R, CLK ([common](../common/)) |
+| Pins 12, 13, 14, 15, 17, 19 | D6, D7, D8, D9, D11, D13 | P10 HUB12 IN: A, B, LAT, OE, R, CLK ([P10 Common Circuit Diagram](../P10%20Common%20Circuit%20Diagram/)) |
 | GND | GND | All grounds common |
 
 Display: 6 × P10 panels (32 × 16) in a 3 × 2 layout = 96 × 32 px.

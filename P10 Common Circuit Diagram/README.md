@@ -1,10 +1,12 @@
-# Common — P10 panel, RTC and GPS connection (all P10 projects)
+# P10 Common Circuit Diagram (all P10 projects)
+
+This page covers the wiring shared by the P10 projects: P10 panels, DS3231 RTC, SIM28ML GPS and the ESP-01 Wi-Fi link.
 
 Every P10 sketch in this repo drives the panels with **DMD2 `SPIDMD`** using its default pins. So the controller → panel wiring is the same in every project, and it is documented once here.
 
-![P10 HUB12 connection](p10-hub12-connection.svg)
+![P10 common circuit diagram](p10-common-circuit-diagram.svg)
 
-Files: [`p10-hub12-connection.svg`](p10-hub12-connection.svg) (scalable) · [`p10-hub12-connection.png`](p10-hub12-connection.png) (for printing).
+Files: [`p10-common-circuit-diagram.svg`](p10-common-circuit-diagram.svg) (scalable) · [`p10-common-circuit-diagram.png`](p10-common-circuit-diagram.png) (for printing).
 
 ## Controller → P10 input connector
 
@@ -45,6 +47,20 @@ The module already has 4.7k pull-ups on SDA/SCL, so no extra resistors are neede
 - 9600 baud. The antenna needs a clear view of the sky.
 - D0 is also the upload pin. **Remove J2 (or unplug GPS TX) while uploading.**
 
+## ESP-01 Wi-Fi link (3-Panel GPS Clock, 2-Panel GPS Clock ESP01)
+
+| ESP-01 pin | Connects to |
+|---|---|
+| GPIO2 | ATmega328P **D4 / chip pin 6** (SoftwareSerial RX) |
+| VCC, CH_PD (EN) | **+3.3 V only** (never 5 V) |
+| GND | ATmega GND |
+| TX, RX, GPIO0, RST | not connected |
+
+- One wire, ESP-01 → ATmega only. The ESP sends `FMT,12` / `FMT,24` at **1200 baud** (`ESP_BAUD` must match in both sketches). 1200 is used because the P10 refresh interrupt garbles SoftwareSerial at 9600.
+- GPIO2 is used instead of TX because the ESP8266 prints boot messages on TX at power-up.
+- **Do not add a pull-down** on the GPIO2 wire: GPIO2 must be HIGH when the ESP-01 boots. The link idles HIGH, so it works as is.
+- The Target Date 3-Panel project is different: its ESP talks to the Uno on D0 at 9600 baud.
+
 ## Panel chain order (viewed from the back)
 
 DMD2 shifts the **top** row of panels out first, so it ends up farthest from the controller. The controller cable therefore goes into the **bottom** row:
@@ -78,6 +94,6 @@ Panel power: every P10 panel has its own 5 V screw terminals. Size the supply fo
 All P10 diagrams are drawn by [`tools/gen_p10_diagrams.py`](tools/gen_p10_diagrams.py):
 
 ```
-python3 tools/gen_p10_diagrams.py common.svg clock.svg
-rsvg-convert -w 1460 common.svg -o common.png   # optional PNG
+python3 tools/gen_p10_diagrams.py p10-common-circuit-diagram.svg clock.svg
+rsvg-convert -w 1460 p10-common-circuit-diagram.svg -o p10-common-circuit-diagram.png   # optional PNG
 ```
