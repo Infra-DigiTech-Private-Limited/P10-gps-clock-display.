@@ -1,4 +1,4 @@
-# Common — P10 panel connection (all P10 projects)
+# Common — P10 panel, RTC and GPS connection (all P10 projects)
 
 Every P10 sketch in this repo drives the panels with **DMD2 `SPIDMD`** using its default pins. So the controller → panel wiring is the same in every project, and it is documented once here.
 
@@ -21,6 +21,29 @@ Files: [`p10-hub12-connection.svg`](p10-hub12-connection.svg) (scalable) · [`p1
 
 - Keep **D10** free. It is the SPI SS pin and must stay an output for SPI to work as master.
 - D12 (MISO) is taken by the SPI hardware but not wired to the panel.
+
+## RTC (DS3231) connection
+
+| DS3231 module | ATmega328P (Arduino pin / chip pin) |
+|---|---|
+| SCL | A5 / 28 |
+| SDA | A4 / 27 |
+| VCC | +5V |
+| GND | GND |
+
+The module already has 4.7k pull-ups on SDA/SCL, so no extra resistors are needed. Keep its backup battery fitted so time survives power cuts.
+
+## GPS (SIM28ML) connection
+
+| GPS module | ATmega328P (Arduino pin / chip pin) |
+|---|---|
+| TX | D0 RXD / 2, through jumper J2 |
+| RX | not connected (the clock only listens) |
+| VCC | +5V (check your module board: a bare SIM28ML chip runs on 3.3 V) |
+| GND | GND |
+
+- 9600 baud. The antenna needs a clear view of the sky.
+- D0 is also the upload pin. **Remove J2 (or unplug GPS TX) while uploading.**
 
 ## Panel chain order (viewed from the back)
 

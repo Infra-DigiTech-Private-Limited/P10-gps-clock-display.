@@ -198,9 +198,9 @@ def chain(s, x, y, wide, high, title, pw=110, ph=58, gx=24, gy=34):
 # 1. COMMON P10 CONNECTION
 # --------------------------------------------------------------------------
 def common_diagram():
-    s = Svg(1460, 960)
+    s = Svg(1460, 1230)
     s.text(730, 40, "P10 panel connection — common to all Infra DigiTech P10 projects (DMD2 SPIDMD)", 22, "middle", "bold")
-    s.text(730, 64, "ATmega328P / Arduino Uno → HUB12 input of the first panel · panels chained OUT → IN with the ribbon cable", 13, "middle", c=C_DIM)
+    s.text(730, 64, "ATmega328P / Arduino Uno → HUB12 input of the first panel · RTC and GPS connection · panel chain order", 13, "middle", c=C_DIM)
 
     # MCU (only the pins that matter here)
     x1, x2, top = 110, 370, 120
@@ -237,20 +237,47 @@ def common_diagram():
         s.text(tx+16, ty+32+k*38, a_, 13, "start", "bold", C_SPI)
         s.text(tx+70, ty+32+k*38, b_, 12)
 
+    # ---- RTC + GPS section
+    s.text(110, 572, "RTC and GPS — same wiring in every P10 project", 16, "start", "bold")
+    s.line(110, 582, 1350, 582, "#cfd8dc", 1.5)
+    mx1, mx2 = 560, 820
+    s.box(mx1, 615, mx2, 760, "ATmega328P / Uno", "#e3f2fd", "join all GND: MCU pin 8 / 22")
+    s.text(mx1+14, 655, "pin 2 · D0 RXD", 13, "start", "bold"); s.line(mx1-30, 650, mx1, 650, C_GPS)
+    s.text(mx2-14, 655, "SCL · A5 · pin 28", 13, "end", "bold"); s.line(mx2, 650, mx2+30, 650, C_I2C)
+    s.text(mx2-14, 705, "SDA · A4 · pin 27", 13, "end", "bold"); s.line(mx2, 700, mx2+30, 700, C_I2C)
+    s.text(mx1+14, 745, "VCC pin 7 · +5V", 12, c=C_DIM)
+    # GPS module (left)
+    s.box(110, 625, 330, 765, "GPS module (SIM28ML)", "#f3e5f5", "9600 baud · antenna needs sky view")
+    for lbl, y, c in (("TX", 650, "#212121"), ("RX  n.c.", 680, "#90a4ae"), ("VCC", 710, "#212121"), ("GND", 740, "#212121")):
+        s.text(120, y+5, lbl, 13, "start", "bold", c)
+    s.line(330, 650, 420, 650, C_GPS); s.jumper(420, 650, C_GPS, "J2")
+    s.line(449, 650, mx1-30, 650, C_GPS); s.text(432, 672, "remove to upload", 10, "middle", c="#b71c1c")
+    s.line(330, 710, 360, 710, C_PWR); s.tag(360, 710, "+5V", C_PWR, "start")
+    s.line(330, 740, 380, 740, C_GND); s.gnd(380, 740)
+    # DS3231 (right)
+    s.box(1090, 625, 1330, 775, "DS3231 RTC module", "#e8f5e9", "CR2032 backup battery fitted")
+    for lbl, y in (("SCL", 650), ("SDA", 700), ("VCC", 728), ("GND", 756)):
+        s.text(1100, y+5, lbl, 13, "start", "bold")
+    s.line(mx2+30, 650, 1090, 650, C_I2C); s.line(mx2+30, 700, 1090, 700, C_I2C)
+    s.text(960, 643, "I²C clock", 11, "middle", c=C_I2C); s.text(960, 693, "I²C data", 11, "middle", c=C_I2C)
+    s.line(1040, 728, 1090, 728, C_PWR); s.tag(1040, 728, "+5V", C_PWR, "end")
+    s.line(1050, 756, 1090, 756, C_GND); s.gnd(1050, 756)
+    s.text(960, 677, "module has 4.7k pull-ups", 11, "middle", c=C_DIM, italic=True)
+
     # chains
-    chain(s, 110, 590, 3, 1, "3 × 1 chain (96 × 16) — viewed from the BACK")
-    chain(s, 760, 590, 3, 2, "3 × 2 chain (96 × 32) — viewed from the BACK")
+    chain(s, 110, 860, 3, 1, "3 × 1 chain (96 × 16) — viewed from the BACK")
+    chain(s, 760, 860, 3, 2, "3 × 2 chain (96 × 32) — viewed from the BACK")
 
     # notes
-    s.box(110, 800, 1350, 930, "Notes", "#fafafa")
+    s.box(110, 1070, 1350, 1200, "Notes", "#fafafa")
     notes = [
         "Pins come from DMD2's SPIDMD defaults (nOE = D9, A = D6, B = D7, LAT = D8) plus hardware SPI (D11 data, D13 clock). Same in every P10 sketch in this repo.",
         "Chain order follows how DMD2 shifts the data: the controller cable goes into the BOTTOM row, then the bottom row's last OUT goes up to the top row's first IN.",
         "Use short, good-quality ribbon cables. If the top and bottom halves look swapped, swap the cable between the rows (P3 OUT → P4 IN).",
-        "Panel power (5 V screw terminals on every panel) is not shown. Join panel GND and controller GND.",
+        "GPS TX → D0 through J2 (remove J2 while uploading). RTC on A4/A5. Panel power is not shown. Join all GND together.",
     ]
-    for k, t in enumerate(notes): s.text(130, 830 + k*22, t, 12)
-    s.legend(130, 918, [("P10 signals", C_SPI), ("GND", C_GND)])
+    for k, t in enumerate(notes): s.text(130, 1100 + k*22, t, 12)
+    s.legend(130, 1188, [("P10 signals", C_SPI), ("GND", C_GND), ("Power", C_PWR), ("I²C (RTC)", C_I2C), ("GPS", C_GPS)])
     return s.done()
 
 
@@ -267,9 +294,10 @@ def clock6_ampm_diagram():
     L, R = MX1-30, MX2+30
 
     # ---- GPS -> J2 -> D0, FTDI by net labels
-    s.box(110, 205, 250, 295, "SIM28ML GPS", "#f3e5f5", "RX not used · 9600 baud")
-    s.text(120, py(2)+5, "TX", 13, "start", "bold"); s.text(120, 275, "GND", 13, "start", "bold")
-    s.line(250, 270, 275, 270, C_GND); s.gnd(275, 270)
+    s.box(110, 205, 250, 300, "SIM28ML GPS", "#f3e5f5", "RX not used · 9600 baud")
+    s.text(120, py(2)+5, "TX", 13, "start", "bold")
+    s.text(120, 263, "VCC", 13, "start", "bold"); s.line(250, 258, 268, 258, C_PWR); s.tag(268, 258, "+5V", C_PWR, "start")
+    s.text(120, 289, "GND", 13, "start", "bold"); s.line(250, 284, 275, 284, C_GND); s.gnd(275, 284)
     s.line(250, py(2), 330, py(2), C_GPS); s.jumper(330, py(2), C_GPS, "J2")
     s.line(359, py(2), L, py(2), C_GPS); s.dot(420, py(2), C_GPS)
     s.line(420, py(2), 420, py(2)+20, C_SIG); s.tag(420, py(2)+20, "FTDI TXO", C_SIG, "start")
