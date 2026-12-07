@@ -40,6 +40,9 @@ Everything else is the same: GPS time sync, DS3231 RTC fallback, safe RTC read, 
 P10 6-Panel GPS Clock with DD-MM-YY AM PM/
 ├── GPS_P10_CLOCK_12H_AMPM_24H/
 │   └── GPS_P10_CLOCK_12H_AMPM_24H.ino   ← clock firmware (ATmega328P)
+├── circuit/
+│   ├── connection-diagram.svg           ← connection diagram
+│   └── connection-diagram.png           ← same, for printing
 └── README.md
 ```
 
@@ -64,6 +67,10 @@ This is a single ATmega328P sketch. It has no ESP-01 or Wi-Fi.
 
 ## Hardware and wiring
 
+![Connection diagram](circuit/connection-diagram.svg)
+
+P10 connector pinout and panel chain order are shared by all P10 projects: see [`common/`](../common/).
+
 | ATmega pin | Arduino pin | Connects to |
 |---|---|---|
 | Pin 2 (PD0) | D0 / RX | GPS **TX** (9600 baud) |
@@ -71,12 +78,14 @@ This is a single ATmega328P sketch. It has no ESP-01 or Wi-Fi.
 | Pin 5 (PD3) | D3 | 12/24-hour switch or jumper → GND |
 | Pin 27 (PC4) | A4 / SDA | DS3231 SDA |
 | Pin 28 (PC5) | A5 / SCL | DS3231 SCL |
-| SPI + D6/D7/D8/D9 | — | P10 panel connector (standard DMD2 wiring) |
+| Pins 12, 13, 14, 15, 17, 19 | D6, D7, D8, D9, D11, D13 | P10 HUB12 IN: A, B, LAT, OE, R, CLK ([common](../common/)) |
 | GND | GND | All grounds common |
 
 Display: 6 × P10 panels (32 × 16) in a 3 × 2 layout = 96 × 32 px.
 
-> ⚠️ Unplug the GPS from D0 while uploading code.
+Display chain (viewed from the back): bottom row P1 → P2 → P3, then up to the top row P4 → P5 → P6.
+
+> ⚠️ Unplug the GPS from D0 while uploading code (remove J2 in the diagram).
 
 ---
 

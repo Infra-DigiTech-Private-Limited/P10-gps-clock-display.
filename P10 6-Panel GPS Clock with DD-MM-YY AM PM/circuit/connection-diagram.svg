@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1180" viewBox="0 0 1460 1180" font-family="Arial, Helvetica, sans-serif">
+<rect width="1460" height="1180" fill="#ffffff"/>
+<text x="730" y="40" font-size="22" text-anchor="middle" font-weight="bold" fill="#212121">P10 6-Panel GPS Clock (12 h AM/PM · 24 h) — connection diagram</text>
+<text x="730" y="64" font-size="13" text-anchor="middle" font-weight="normal" fill="#546e7a">Sketch: GPS_P10_CLOCK_12H_AMPM_24H.ino  ·  ATmega328P + SIM28ML GPS + DS3231 RTC + 6 × P10 (3 × 2)  ·  Infra DigiTech</text>
+<rect x="600" y="150" width="260" height="670" rx="8" fill="#e3f2fd" stroke="#37474f" stroke-width="2"/>
+<text x="730.0" y="140" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">ATmega328P (DIP-28)</text>
+<text x="730.0" y="838" font-size="12" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">16 MHz · Arduino Uno bootloader</text>
+<line x1="570" y1="190" x2="600" y2="190" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="195" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">1</text>
+<text x="634" y="195" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">RESET</text>
+<line x1="570" y1="236" x2="600" y2="236" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="241" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">2</text>
+<text x="634" y="241" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PD0 · D0 RXD</text>
+<line x1="570" y1="282" x2="600" y2="282" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="287" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">3</text>
+<text x="634" y="287" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PD1 · D1 TXD</text>
+<line x1="570" y1="328" x2="600" y2="328" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="333" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">4</text>
+<text x="634" y="333" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PD2 · D2</text>
+<line x1="570" y1="374" x2="600" y2="374" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="379" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">5</text>
+<text x="634" y="379" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PD3 · D3</text>
+<text x="588" y="425" font-size="11" text-anchor="end" font-weight="normal" fill="#90a4ae">n.c.</text>
+<text x="610" y="425" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">6</text>
+<text x="634" y="425" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PD4 · D4</text>
+<line x1="570" y1="466" x2="600" y2="466" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="471" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">7</text>
+<text x="634" y="471" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">VCC</text>
+<line x1="570" y1="512" x2="600" y2="512" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="517" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">8</text>
+<text x="634" y="517" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">GND</text>
+<line x1="570" y1="558" x2="600" y2="558" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="563" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">9</text>
+<text x="634" y="563" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">XTAL1</text>
+<line x1="570" y1="604" x2="600" y2="604" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="609" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">10</text>
+<text x="634" y="609" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">XTAL2</text>
+<text x="588" y="655" font-size="11" text-anchor="end" font-weight="normal" fill="#90a4ae">n.c.</text>
+<text x="610" y="655" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">11</text>
+<text x="634" y="655" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PD5 · D5</text>
+<line x1="570" y1="696" x2="600" y2="696" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="701" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">12</text>
+<text x="634" y="701" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PD6 · D6</text>
+<line x1="570" y1="742" x2="600" y2="742" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="747" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">13</text>
+<text x="634" y="747" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PD7 · D7</text>
+<line x1="570" y1="788" x2="600" y2="788" stroke="#455a64" stroke-width="2.2"/>
+<text x="610" y="793" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">14</text>
+<text x="634" y="793" font-size="13" text-anchor="start" font-weight="normal" fill="#212121">PB0 · D8</text>
+<line x1="860" y1="190" x2="890" y2="190" stroke="#455a64" stroke-width="2.2"/>
+<text x="850" y="195" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">28</text>
+<text x="826" y="195" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">A5 · SCL</text>
+<line x1="860" y1="236" x2="890" y2="236" stroke="#455a64" stroke-width="2.2"/>
+<text x="850" y="241" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">27</text>
+<text x="826" y="241" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">A4 · SDA</text>
+<text x="872" y="287" font-size="11" text-anchor="start" font-weight="normal" fill="#90a4ae">n.c.</text>
+<text x="850" y="287" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">26</text>
+<text x="826" y="287" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">A3</text>
+<text x="872" y="333" font-size="11" text-anchor="start" font-weight="normal" fill="#90a4ae">n.c.</text>
+<text x="850" y="333" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">25</text>
+<text x="826" y="333" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">A2</text>
+<text x="872" y="379" font-size="11" text-anchor="start" font-weight="normal" fill="#90a4ae">n.c.</text>
+<text x="850" y="379" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">24</text>
+<text x="826" y="379" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">A1</text>
+<text x="872" y="425" font-size="11" text-anchor="start" font-weight="normal" fill="#90a4ae">n.c.</text>
+<text x="850" y="425" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">23</text>
+<text x="826" y="425" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">A0</text>
+<line x1="860" y1="466" x2="890" y2="466" stroke="#455a64" stroke-width="2.2"/>
+<text x="850" y="471" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">22</text>
+<text x="826" y="471" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">GND</text>
+<line x1="860" y1="512" x2="890" y2="512" stroke="#455a64" stroke-width="2.2"/>
+<text x="850" y="517" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">21</text>
+<text x="826" y="517" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">AREF</text>
+<line x1="860" y1="558" x2="890" y2="558" stroke="#455a64" stroke-width="2.2"/>
+<text x="850" y="563" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">20</text>
+<text x="826" y="563" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">AVCC</text>
+<line x1="860" y1="604" x2="890" y2="604" stroke="#455a64" stroke-width="2.2"/>
+<text x="850" y="609" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">19</text>
+<text x="826" y="609" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">D13 · SCK</text>
+<text x="872" y="655" font-size="11" text-anchor="start" font-weight="normal" fill="#90a4ae">n.c.</text>
+<text x="850" y="655" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">18</text>
+<text x="826" y="655" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">D12 · MISO</text>
+<line x1="860" y1="696" x2="890" y2="696" stroke="#455a64" stroke-width="2.2"/>
+<text x="850" y="701" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">17</text>
+<text x="826" y="701" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">D11 · MOSI</text>
+<text x="872" y="747" font-size="11" text-anchor="start" font-weight="normal" fill="#90a4ae">n.c.</text>
+<text x="850" y="747" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">16</text>
+<text x="826" y="747" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">D10 · SS</text>
+<line x1="860" y1="788" x2="890" y2="788" stroke="#455a64" stroke-width="2.2"/>
+<text x="850" y="793" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">15</text>
+<text x="826" y="793" font-size="13" text-anchor="end" font-weight="normal" fill="#212121">D9 · PB1</text>
+<rect x="110" y="205" width="140" height="90" rx="8" fill="#f3e5f5" stroke="#37474f" stroke-width="2"/>
+<text x="180.0" y="195" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">SIM28ML GPS</text>
+<text x="180.0" y="313" font-size="12" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">RX not used · 9600 baud</text>
+<text x="120" y="241" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">TX</text>
+<text x="120" y="275" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">GND</text>
+<line x1="250" y1="270" x2="275" y2="270" stroke="#212121" stroke-width="2.2"/>
+<line x1="275" y1="270" x2="275" y2="280" stroke="#212121" stroke-width="2.2"/>
+<line x1="265" y1="280" x2="285" y2="280" stroke="#212121" stroke-width="2.2"/>
+<line x1="269" y1="285" x2="281" y2="285" stroke="#212121" stroke-width="2.2"/>
+<line x1="273" y1="290" x2="277" y2="290" stroke="#212121" stroke-width="2.2"/>
+<line x1="250" y1="236" x2="330" y2="236" stroke="#6a1b9a" stroke-width="2.2"/>
+<circle cx="330" cy="236" r="5" fill="#fff" stroke="#6a1b9a" stroke-width="2"/>
+<circle cx="354" cy="236" r="5" fill="#fff" stroke="#6a1b9a" stroke-width="2"/>
+<text x="342" y="224" font-size="11" text-anchor="middle" font-weight="bold" fill="#212121">J2</text>
+<line x1="359" y1="236" x2="570" y2="236" stroke="#6a1b9a" stroke-width="2.2"/>
+<circle cx="420" cy="236" r="4" fill="#6a1b9a"/>
+<line x1="420" y1="236" x2="420" y2="256" stroke="#ef6c00" stroke-width="2.2"/>
+<polygon points="420,256 428,245 491.6,245 491.6,267 428,267" fill="#fff" stroke="#ef6c00" stroke-width="1.6"/>
+<text x="430" y="261" font-size="12" text-anchor="start" font-weight="bold" fill="#ef6c00">FTDI TXO</text>
+<text x="342" y="258" font-size="10" text-anchor="middle" font-weight="normal" fill="#b71c1c">remove J2</text>
+<text x="342" y="270" font-size="10" text-anchor="middle" font-weight="normal" fill="#b71c1c">to upload</text>
+<line x1="530" y1="282" x2="570" y2="282" stroke="#ef6c00" stroke-width="2.2"/>
+<polygon points="530,282 522,271 458.4,271 458.4,293 522,293" fill="#fff" stroke="#ef6c00" stroke-width="1.6"/>
+<text x="520" y="287" font-size="12" text-anchor="end" font-weight="bold" fill="#ef6c00">FTDI RXI</text>
+<line x1="388" y1="190" x2="570" y2="190" stroke="#ef6c00" stroke-width="2.2"/>
+<line x1="380" y1="180" x2="380" y2="200" stroke="#ef6c00" stroke-width="2.6"/>
+<line x1="388" y1="180" x2="388" y2="200" stroke="#ef6c00" stroke-width="2.6"/>
+<text x="384" y="175" font-size="11" text-anchor="middle" font-weight="normal" fill="#212121">100nF</text>
+<line x1="380" y1="190" x2="360" y2="190" stroke="#ef6c00" stroke-width="2.2"/>
+<polygon points="360,190 352,179 288.4,179 288.4,201 352,201" fill="#fff" stroke="#ef6c00" stroke-width="1.6"/>
+<text x="350" y="195" font-size="12" text-anchor="end" font-weight="bold" fill="#ef6c00">FTDI DTR</text>
+<circle cx="480" cy="190" r="4" fill="#ef6c00"/>
+<line x1="480" y1="190" x2="480" y2="150" stroke="#c62828" stroke-width="2.2"/>
+<rect x="473" y="110" width="14" height="40" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="492" y="134" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">10k</text>
+<line x1="480" y1="110" x2="480" y2="100" stroke="#c62828" stroke-width="2.2"/>
+<line x1="480" y1="100" x2="480" y2="90" stroke="#c62828" stroke-width="2.2"/>
+<line x1="471" y1="90" x2="489" y2="90" stroke="#c62828" stroke-width="2.2"/>
+<text x="480" y="85" font-size="12" text-anchor="middle" font-weight="bold" fill="#c62828">+5V</text>
+<rect x="110" y="830" width="150" height="90" rx="8" fill="#f3e5f5" stroke="#37474f" stroke-width="2"/>
+<text x="185.0" y="820" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">FTDI / USB-serial</text>
+<text x="185.0" y="938" font-size="12" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">programming only · 5V, GND to board</text>
+<text x="250" y="857" font-size="13" text-anchor="end" font-weight="bold" fill="#212121">DTR</text>
+<line x1="260" y1="852" x2="290" y2="852" stroke="#ef6c00" stroke-width="2.2"/>
+<polygon points="290,852 298,841 361.6,841 361.6,863 298,863" fill="#fff" stroke="#ef6c00" stroke-width="1.6"/>
+<text x="300" y="857" font-size="12" text-anchor="start" font-weight="bold" fill="#ef6c00">FTDI DTR</text>
+<text x="250" y="883" font-size="13" text-anchor="end" font-weight="bold" fill="#212121">TXO</text>
+<line x1="260" y1="878" x2="290" y2="878" stroke="#ef6c00" stroke-width="2.2"/>
+<polygon points="290,878 298,867 361.6,867 361.6,889 298,889" fill="#fff" stroke="#ef6c00" stroke-width="1.6"/>
+<text x="300" y="883" font-size="12" text-anchor="start" font-weight="bold" fill="#ef6c00">FTDI TXO</text>
+<text x="250" y="909" font-size="13" text-anchor="end" font-weight="bold" fill="#212121">RXI</text>
+<line x1="260" y1="904" x2="290" y2="904" stroke="#ef6c00" stroke-width="2.2"/>
+<polygon points="290,904 298,893 361.6,893 361.6,915 298,915" fill="#fff" stroke="#ef6c00" stroke-width="1.6"/>
+<text x="300" y="909" font-size="12" text-anchor="start" font-weight="bold" fill="#ef6c00">FTDI RXI</text>
+<line x1="410" y1="328" x2="570" y2="328" stroke="#ef6c00" stroke-width="2.2"/>
+<rect x="330" y="312" width="80" height="32" rx="4" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
+<text x="370" y="333" font-size="12" text-anchor="middle" font-weight="bold" fill="#ef6c00">BUZZER</text>
+<text x="320" y="333" font-size="11" text-anchor="end" font-weight="normal" fill="#546e7a">IN</text>
+<line x1="440" y1="374" x2="570" y2="374" stroke="#ef6c00" stroke-width="2.2"/>
+<circle cx="410" cy="374" r="5" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
+<circle cx="434" cy="374" r="5" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
+<text x="422" y="362" font-size="11" text-anchor="middle" font-weight="bold" fill="#212121">J1 12/24 h</text>
+<line x1="405" y1="374" x2="380" y2="374" stroke="#212121" stroke-width="2.2"/>
+<line x1="380" y1="374" x2="380" y2="384" stroke="#212121" stroke-width="2.2"/>
+<line x1="370" y1="384" x2="390" y2="384" stroke="#212121" stroke-width="2.2"/>
+<line x1="374" y1="389" x2="386" y2="389" stroke="#212121" stroke-width="2.2"/>
+<line x1="378" y1="394" x2="382" y2="394" stroke="#212121" stroke-width="2.2"/>
+<text x="250" y="394" font-size="11" text-anchor="middle" font-weight="normal" fill="#546e7a">open = 24 h · to GND = 12 h + AM/PM</text>
+<line x1="500" y1="466" x2="570" y2="466" stroke="#c62828" stroke-width="2.2"/>
+<line x1="500" y1="466" x2="500" y2="456" stroke="#c62828" stroke-width="2.2"/>
+<line x1="491" y1="456" x2="509" y2="456" stroke="#c62828" stroke-width="2.2"/>
+<text x="500" y="451" font-size="12" text-anchor="middle" font-weight="bold" fill="#c62828">+5V</text>
+<text x="430" y="471" font-size="11" text-anchor="middle" font-weight="normal" fill="#546e7a">+100nF</text>
+<line x1="500" y1="512" x2="570" y2="512" stroke="#212121" stroke-width="2.2"/>
+<line x1="500" y1="512" x2="500" y2="522" stroke="#212121" stroke-width="2.2"/>
+<line x1="490" y1="522" x2="510" y2="522" stroke="#212121" stroke-width="2.2"/>
+<line x1="494" y1="527" x2="506" y2="527" stroke="#212121" stroke-width="2.2"/>
+<line x1="498" y1="532" x2="502" y2="532" stroke="#212121" stroke-width="2.2"/>
+<line x1="400" y1="558" x2="570" y2="558" stroke="#455a64" stroke-width="2.2"/>
+<circle cx="470" cy="558" r="4" fill="#455a64"/>
+<line x1="400" y1="604" x2="570" y2="604" stroke="#455a64" stroke-width="2.2"/>
+<circle cx="470" cy="604" r="4" fill="#455a64"/>
+<rect x="461" y="570" width="18" height="22" fill="#fff" stroke="#455a64" stroke-width="2"/>
+<line x1="470" y1="558" x2="470" y2="570" stroke="#455a64" stroke-width="2.2"/>
+<line x1="470" y1="592" x2="470" y2="604" stroke="#455a64" stroke-width="2.2"/>
+<text x="500" y="586" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">16 MHz</text>
+<line x1="392" y1="548" x2="392" y2="568" stroke="#455a64" stroke-width="2.6"/>
+<line x1="400" y1="548" x2="400" y2="568" stroke="#455a64" stroke-width="2.6"/>
+<text x="396" y="543" font-size="11" text-anchor="middle" font-weight="normal" fill="#212121">22pF</text>
+<line x1="392" y1="558" x2="360" y2="558" stroke="#212121" stroke-width="2.2"/>
+<line x1="360" y1="558" x2="360" y2="568" stroke="#212121" stroke-width="2.2"/>
+<line x1="350" y1="568" x2="370" y2="568" stroke="#212121" stroke-width="2.2"/>
+<line x1="354" y1="573" x2="366" y2="573" stroke="#212121" stroke-width="2.2"/>
+<line x1="358" y1="578" x2="362" y2="578" stroke="#212121" stroke-width="2.2"/>
+<line x1="392" y1="594" x2="392" y2="614" stroke="#455a64" stroke-width="2.6"/>
+<line x1="400" y1="594" x2="400" y2="614" stroke="#455a64" stroke-width="2.6"/>
+<text x="396" y="589" font-size="11" text-anchor="middle" font-weight="normal" fill="#212121">22pF</text>
+<line x1="392" y1="604" x2="360" y2="604" stroke="#212121" stroke-width="2.2"/>
+<line x1="360" y1="604" x2="360" y2="614" stroke="#212121" stroke-width="2.2"/>
+<line x1="350" y1="614" x2="370" y2="614" stroke="#212121" stroke-width="2.2"/>
+<line x1="354" y1="619" x2="366" y2="619" stroke="#212121" stroke-width="2.2"/>
+<line x1="358" y1="624" x2="362" y2="624" stroke="#212121" stroke-width="2.2"/>
+<line x1="470" y1="696" x2="570" y2="696" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="470,696 462,685 420.0,685 420.0,707 462,707" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="460" y="701" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 A</text>
+<line x1="470" y1="742" x2="570" y2="742" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="470,742 462,731 420.0,731 420.0,753 462,753" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="460" y="747" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 B</text>
+<line x1="470" y1="788" x2="570" y2="788" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="470,788 462,777 405.6,777 405.6,799 462,799" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="460" y="793" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 LAT</text>
+<rect x="1150" y="160" width="180" height="160" rx="8" fill="#e8f5e9" stroke="#37474f" stroke-width="2"/>
+<text x="1240.0" y="150" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">DS3231 RTC module</text>
+<text x="1240.0" y="338" font-size="12" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">battery-backed</text>
+<text x="1160" y="195" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">SCL</text>
+<text x="1160" y="241" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">SDA</text>
+<text x="1160" y="277" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">VCC</text>
+<text x="1160" y="307" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">GND</text>
+<line x1="890" y1="190" x2="1150" y2="190" stroke="#2e7d32" stroke-width="2.2"/>
+<line x1="890" y1="236" x2="1150" y2="236" stroke="#2e7d32" stroke-width="2.2"/>
+<line x1="1100" y1="272" x2="1150" y2="272" stroke="#c62828" stroke-width="2.2"/>
+<line x1="1100" y1="272" x2="1100" y2="262" stroke="#c62828" stroke-width="2.2"/>
+<line x1="1091" y1="262" x2="1109" y2="262" stroke="#c62828" stroke-width="2.2"/>
+<text x="1100" y="257" font-size="12" text-anchor="middle" font-weight="bold" fill="#c62828">+5V</text>
+<line x1="1060" y1="302" x2="1150" y2="302" stroke="#212121" stroke-width="2.2"/>
+<line x1="1060" y1="302" x2="1060" y2="312" stroke="#212121" stroke-width="2.2"/>
+<line x1="1050" y1="312" x2="1070" y2="312" stroke="#212121" stroke-width="2.2"/>
+<line x1="1054" y1="317" x2="1066" y2="317" stroke="#212121" stroke-width="2.2"/>
+<line x1="1058" y1="322" x2="1062" y2="322" stroke="#212121" stroke-width="2.2"/>
+<text x="975" y="258" font-size="11" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">module has 4.7k pull-ups</text>
+<line x1="890" y1="466" x2="930" y2="466" stroke="#212121" stroke-width="2.2"/>
+<line x1="930" y1="466" x2="930" y2="476" stroke="#212121" stroke-width="2.2"/>
+<line x1="920" y1="476" x2="940" y2="476" stroke="#212121" stroke-width="2.2"/>
+<line x1="924" y1="481" x2="936" y2="481" stroke="#212121" stroke-width="2.2"/>
+<line x1="928" y1="486" x2="932" y2="486" stroke="#212121" stroke-width="2.2"/>
+<line x1="890" y1="512" x2="930" y2="512" stroke="#455a64" stroke-width="2.2"/>
+<text x="940" y="517" font-size="11" text-anchor="start" font-weight="normal" fill="#546e7a">100nF → GND (optional)</text>
+<line x1="890" y1="558" x2="930" y2="558" stroke="#c62828" stroke-width="2.2"/>
+<line x1="930" y1="558" x2="930" y2="548" stroke="#c62828" stroke-width="2.2"/>
+<line x1="921" y1="548" x2="939" y2="548" stroke="#c62828" stroke-width="2.2"/>
+<text x="930" y="543" font-size="12" text-anchor="middle" font-weight="bold" fill="#c62828">+5V</text>
+<text x="944" y="563" font-size="11" text-anchor="start" font-weight="normal" fill="#546e7a">+100nF</text>
+<line x1="890" y1="604" x2="990" y2="604" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="990,604 998,593 1054.4,593 1054.4,615 998,615" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1000" y="609" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">P10 CLK</text>
+<line x1="890" y1="696" x2="990" y2="696" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="990,696 998,685 1040.0,685 1040.0,707 998,707" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1000" y="701" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">P10 R</text>
+<line x1="890" y1="788" x2="990" y2="788" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="990,788 998,777 1047.2,777 1047.2,799 998,799" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1000" y="793" font-size="12" text-anchor="start" font-weight="bold" fill="#1565c0">P10 OE</text>
+<text x="934" y="747" font-size="11" text-anchor="start" font-weight="normal" fill="#90a4ae">(keep free: SPI SS)</text>
+<rect x="1150" y="560" width="180" height="340" rx="8" fill="#fff8e1" stroke="#37474f" stroke-width="2"/>
+<text x="1240.0" y="550" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">P10 HUB12 IN (panel P1)</text>
+<text x="1240.0" y="918" font-size="12" text-anchor="middle" font-weight="normal" fill="#546e7a" font-style="italic">see common/ for pinout &amp; chain</text>
+<text x="1164" y="595" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">1  OE</text>
+<line x1="1120" y1="590" x2="1150" y2="590" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="1120,590 1112,579 1062.8,579 1062.8,601 1112,601" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1110" y="595" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 OE</text>
+<text x="1164" y="639" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">3  A</text>
+<line x1="1120" y1="634" x2="1150" y2="634" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="1120,634 1112,623 1070.0,623 1070.0,645 1112,645" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1110" y="639" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 A</text>
+<text x="1164" y="683" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">5  B</text>
+<line x1="1120" y1="678" x2="1150" y2="678" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="1120,678 1112,667 1070.0,667 1070.0,689 1112,689" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1110" y="683" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 B</text>
+<text x="1164" y="727" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">9  CLK</text>
+<line x1="1120" y1="722" x2="1150" y2="722" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="1120,722 1112,711 1055.6,711 1055.6,733 1112,733" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1110" y="727" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 CLK</text>
+<text x="1164" y="771" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">11 LAT</text>
+<line x1="1120" y1="766" x2="1150" y2="766" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="1120,766 1112,755 1055.6,755 1055.6,777 1112,777" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1110" y="771" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 LAT</text>
+<text x="1164" y="815" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">13 R</text>
+<line x1="1120" y1="810" x2="1150" y2="810" stroke="#1565c0" stroke-width="2.2"/>
+<polygon points="1120,810 1112,799 1070.0,799 1070.0,821 1112,821" fill="#fff" stroke="#1565c0" stroke-width="1.6"/>
+<text x="1110" y="815" font-size="12" text-anchor="end" font-weight="bold" fill="#1565c0">P10 R</text>
+<text x="1164" y="859" font-size="13" text-anchor="start" font-weight="bold" fill="#212121">even pins  GND</text>
+<line x1="1120" y1="854" x2="1150" y2="854" stroke="#212121" stroke-width="2.2"/>
+<line x1="1120" y1="854" x2="1120" y2="864" stroke="#212121" stroke-width="2.2"/>
+<line x1="1110" y1="864" x2="1130" y2="864" stroke="#212121" stroke-width="2.2"/>
+<line x1="1114" y1="869" x2="1126" y2="869" stroke="#212121" stroke-width="2.2"/>
+<line x1="1118" y1="874" x2="1122" y2="874" stroke="#212121" stroke-width="2.2"/>
+<text x="1164" y="884" font-size="12" text-anchor="start" font-weight="normal" fill="#90a4ae">7 C, 15 G: n.c.</text>
+<text x="110" y="976" font-size="14" text-anchor="start" font-weight="bold" fill="#212121">Panel chain 3 × 2 (96 × 32) — viewed from the BACK</text>
+<rect x="180" y="1070" width="96" height="50" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="228.0" y="1097.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P1</text>
+<text x="228.0" y="1113.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="186" y="1084" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="270" y="1084" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="298" y="1070" width="96" height="50" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="346.0" y="1097.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P2</text>
+<text x="346.0" y="1113.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="304" y="1084" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="388" y="1084" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="416" y="1070" width="96" height="50" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="464.0" y="1097.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P3</text>
+<text x="464.0" y="1113.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="422" y="1084" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="506" y="1084" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="180" y="990" width="96" height="50" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="228.0" y="1017.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P4</text>
+<text x="228.0" y="1033.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="186" y="1004" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="270" y="1004" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="298" y="990" width="96" height="50" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="346.0" y="1017.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P5</text>
+<text x="346.0" y="1033.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="304" y="1004" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="388" y="1004" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="416" y="990" width="96" height="50" rx="4" fill="#fbe9e7" stroke="#bf360c" stroke-width="2"/>
+<text x="464.0" y="1017.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#bf360c">P6</text>
+<text x="464.0" y="1033.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#546e7a">32×16</text>
+<text x="422" y="1004" font-size="10" text-anchor="start" font-weight="bold" fill="#1565c0">IN</text>
+<text x="506" y="1004" font-size="10" text-anchor="end" font-weight="bold" fill="#1565c0">OUT</text>
+<rect x="110" y="1081.0" width="52" height="28" rx="4" fill="#e3f2fd" stroke="#37474f" stroke-width="1.6"/>
+<text x="136" y="1100.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#212121">MCU</text>
+<polyline points="162,1095.0 180,1095.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="180,1095.0 171,1090.0 171,1100.0" fill="#1565c0"/>
+<polyline points="276,1095.0 298,1095.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="298,1095.0 289,1090.0 289,1100.0" fill="#1565c0"/>
+<polyline points="394,1095.0 416,1095.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="416,1095.0 407,1090.0 407,1100.0" fill="#1565c0"/>
+<polyline points="512,1095.0 526,1095.0 526,1055.0 166,1055.0 166,1015.0 180,1015.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="180,1015.0 171,1010.0 171,1020.0" fill="#1565c0"/>
+<polyline points="276,1015.0 298,1015.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="298,1015.0 289,1010.0 289,1020.0" fill="#1565c0"/>
+<polyline points="394,1015.0 416,1015.0" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+<polygon points="416,1015.0 407,1010.0 407,1020.0" fill="#1565c0"/>
+<rect x="760" y="975" width="590" height="175" rx="8" fill="#fafafa" stroke="#37474f" stroke-width="2"/>
+<text x="1055.0" y="965" font-size="15" text-anchor="middle" font-weight="bold" fill="#212121">Notes</text>
+<text x="780" y="1005" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">GPS TX → D0 through J2. Remove J2 (or unplug GPS) while uploading.</text>
+<text x="780" y="1025" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">D3 uses the internal pull-up: no resistor needed. Change any time.</text>
+<text x="780" y="1045" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Buzzer on D2: the sketch drives D2 HIGH at start-up.</text>
+<text x="780" y="1065" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">P10 pins are the DMD2 SPIDMD defaults, same as every P10 project.</text>
+<text x="780" y="1085" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Panel power and the 5 V supply are not shown.</text>
+<text x="780" y="1105" font-size="12" text-anchor="start" font-weight="normal" fill="#212121">Join GND of panels, GPS, RTC and ATmega.</text>
+<line x1="780" y1="1135" x2="802" y2="1135" stroke="#c62828" stroke-width="3"/>
+<text x="807" y="1139" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">Power</text>
+<line x1="862.0" y1="1135" x2="884.0" y2="1135" stroke="#212121" stroke-width="3"/>
+<text x="889.0" y="1139" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">GND</text>
+<line x1="930.8" y1="1135" x2="952.8" y2="1135" stroke="#1565c0" stroke-width="3"/>
+<text x="957.8" y="1139" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">P10</text>
+<line x1="999.5999999999999" y1="1135" x2="1021.5999999999999" y2="1135" stroke="#2e7d32" stroke-width="3"/>
+<text x="1026.6" y="1139" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">I²C</text>
+<line x1="1068.3999999999999" y1="1135" x2="1090.3999999999999" y2="1135" stroke="#ef6c00" stroke-width="3"/>
+<text x="1095.3999999999999" y="1139" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">Control</text>
+<line x1="1163.6" y1="1135" x2="1185.6" y2="1135" stroke="#6a1b9a" stroke-width="3"/>
+<text x="1190.6" y="1139" font-size="11" text-anchor="start" font-weight="normal" fill="#212121">GPS</text>
+</svg>
