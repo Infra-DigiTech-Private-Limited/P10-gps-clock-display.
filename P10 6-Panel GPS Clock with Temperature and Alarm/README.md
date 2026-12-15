@@ -8,6 +8,8 @@
 
 It also rings a **buzzer** for alarms. Settings and alarms are changed from a phone over **Wi-Fi** (ESP-01).
 
+**Customer manual:** [P10_GPS_Clock_Temperature_Alarm_Manual_v1.pdf](P10_GPS_Clock_Temperature_Alarm_Manual_v1.pdf)
+
 ![Display preview](images/display-preview.png)
 
 ---
@@ -27,6 +29,7 @@ P10 6-Panel GPS Clock with Temperature and Alarm/
 │   ├── connection-diagram.svg
 │   └── gen_connection_diagram.py  (script that draws the diagram)
 ├── images/display-preview.png
+├── P10_GPS_Clock_Temperature_Alarm_Manual_v1.pdf   ← customer instruction manual
 └── README.md
 ```
 
